@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>videotools</id>
+    <version>0.15.0</version>
+    <title>Video Tools</title>
+    <authors>Bolik.inc</authors>
+    <owners>bolik</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <licenseUrl>https://github.com/bolichik-hue/VideoTools/blob/main/LICENSE</licenseUrl>
+    <projectUrl>https://bolik.online/videotools.php</projectUrl>
+    <packageSourceUrl>https://github.com/bolichik-hue/chocolatey-videotools</packageSourceUrl>
+    <description>Video Tools is a Windows desktop app for converting and merging video locally with ffmpeg: MP4, MKV, MOV, WebM, AVI, GIF, WebP, H.265/HEVC, AV1, subtitles and audio extraction.</description>
+    <summary>Convert and merge videos on Windows with ffmpeg</summary>
+    <releaseNotes>0.15.0: profiles for Discord/VK/YouTube (1080p, 4K, 9:16), target file size for H.265/VP9/AV1, hardware encoding for H.265/AV1, HDR 10-bit for HEVC, audio extraction from folders, updated screenshots and help.</releaseNotes>
+    <copyright>Copyright © 2026 Bolik.inc</copyright>
+    <tags>video converter merge ffmpeg subtitles windows freeware</tags>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
